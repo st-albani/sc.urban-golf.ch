@@ -40,9 +40,9 @@
     "serialize-javascript": "^7.1.4",
     "postcss-selector-parser": "^7.1.6",
     "follow-redirects": "^1.16.2",
-    "glob": "^14.0.3",
+    "glob": "^14.0.7",
     "jake": "^13.0.3",
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.10"
   },
   "devDependencies": {
     "npm-run-all2": "^9.1.0"
