@@ -22,19 +22,19 @@
   },
   "dependencies": {
     "@heroicons/vue": "^2.2.0",
-    "@simplewebauthn/browser": "^14.0.0",
+    "@simplewebauthn/browser": "^14.2.0",
     "@urban-golf/contract": "*",
     "@vue/devtools-api": "^8.2.1",
     "@vueuse/core": "^15.1.0",
     "axios": "^1.22.0",
     "jsqr": "^1.4.0",
-    "marked": "^18.4.0",
+    "marked": "^18.4.1",
     "nanoid": "^6.0.2",
     "pinia": "^4.1.0",
     "qrcode": "^1.5.4",
     "vue": "^3.5.47",
-    "vue-i18n": "^11.4.25",
-    "vue-router": "^5.6.1"
+    "vue-i18n": "^11.4.29",
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",

@@ -17,17 +17,17 @@
     "migrate:create": "node --env-file-if-exists=../.env --env-file-if-exists=./.env ../node_modules/node-pg-migrate/bin/node-pg-migrate.js create --migration-file-language sql -m db/migrations"
   },
   "dependencies": {
-    "@fastify/compress": "^9.3.1",
+    "@fastify/compress": "^9.4.2",
     "@fastify/cookie": "^11.1.5",
     "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.1",
     "@fastify/rate-limit": "^11.3.0",
-    "@simplewebauthn/server": "^14.1.0",
+    "@simplewebauthn/server": "^14.2.0",
     "@urban-golf/contract": "*",
     "dotenv": "^18.0.10",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "node-pg-migrate": "^9.0.1",
-    "nodemailer": "^10.6.3",
+    "nodemailer": "^10.6.6",
     "pg": "^8.23.1"
   },
   "devDependencies": {
