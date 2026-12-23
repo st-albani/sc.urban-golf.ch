@@ -38,7 +38,7 @@
   },
   "overrides": {
     "serialize-javascript": "^7.1.4",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "follow-redirects": "^1.16.2",
     "glob": "^14.0.7",
     "jake": "^13.0.3",
